@@ -473,6 +473,8 @@ def merge_root(
                     destination,
                 )
                 raise ValueError(msg)
+    if progress_bar is None:
+        progress_bar = False
     if progress_bar is not False:
         number_of_items = len(files)
         if progress_bar is True:
